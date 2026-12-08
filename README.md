@@ -16,7 +16,7 @@
     <img src="https://img.shields.io/badge/Map%20Room-海图室知识库-1f1b14?style=for-the-badge&labelColor=14120e&logo=obsidian&logoColor=c6a15b" alt="Map Room" />
   </a>
   <a href="https://club.liangshuang.me">
-    <img src="https://img.shields.io/badge/Club-进阶群成员站-1f1b14?style=for-the-badge&labelColor=14120e&logo=compass&logoColor=ff9a5c" alt="LSwithyou Club" />
+    <img src="https://img.shields.io/badge/Club-进阶群成员站-1f1b14?style=for-the-badge&labelColor=14120e&logo=gitbook&logoColor=ff9a5c" alt="LSwithyou Club" />
   </a>
   <a href="https://x.com/liangshuang2026">
     <img src="https://img.shields.io/badge/X-@liangshuang2026-14120e?style=for-the-badge&labelColor=14120e&logo=x&logoColor=f0e6cf" alt="X" />
@@ -91,7 +91,7 @@
   <img src="https://img.shields.io/badge/HTML5%20%2F%20CSS3-181511?style=flat-square&logo=html5&logoColor=ff9a5c" alt="HTML5 & CSS3" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-181511?style=flat-square&logo=tailwindcss&logoColor=c6a15b" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Obsidian%20%2F%20Quartz-181511?style=flat-square&logo=obsidian&logoColor=c6a15b" alt="Obsidian & Quartz" />
-  <img src="https://img.shields.io/badge/AI%20Agents%20%26%20Workflows-181511?style=flat-square&logo=openai&logoColor=ff9a5c" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/AI%20Agents%20%26%20Workflows-181511?style=flat-square&logo=githubcopilot&logoColor=ff9a5c" alt="AI Agents" />
   <img src="https://img.shields.io/badge/GitHub%20Pages-181511?style=flat-square&logo=githubpages&logoColor=f0e6cf" alt="GitHub Pages" />
 </p>
 
